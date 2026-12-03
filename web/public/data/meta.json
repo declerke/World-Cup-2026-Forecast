@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-02T06:36:50.472343+00:00",
-  "model_version": "ac2f921",
+  "generated_at_utc": "2026-12-03T11:00:51.087110+00:00",
+  "model_version": "e3a57d8",
   "n_sims": 10000,
   "training_rows": 33014,
   "metrics": {
