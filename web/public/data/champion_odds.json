@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-16T04:09:19.177417+00:00",
-  "model_version": "a738e8d",
+  "generated_at_utc": "2026-12-16T19:18:59.585479+00:00",
+  "model_version": "abca15f",
   "teams": [
     {
       "team": "Spain",
@@ -12,7 +12,7 @@
       "p_r16": 0.9252,
       "p_r32": 1.0,
       "elo": 2346.0,
-      "delta_vs_yesterday": -0.0106
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "England",
@@ -24,7 +24,7 @@
       "p_r16": 0.933,
       "p_r32": 1.0,
       "elo": 2289.4,
-      "delta_vs_yesterday": 0.0037
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Argentina",
@@ -36,7 +36,7 @@
       "p_r16": 0.9659,
       "p_r32": 1.0,
       "elo": 2265.3,
-      "delta_vs_yesterday": 0.0046
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "France",
@@ -48,7 +48,7 @@
       "p_r16": 0.7765,
       "p_r32": 1.0,
       "elo": 2153.5,
-      "delta_vs_yesterday": 0.0034
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Belgium",
@@ -60,7 +60,7 @@
       "p_r16": 0.8606,
       "p_r32": 1.0,
       "elo": 2103.7,
-      "delta_vs_yesterday": -0.0004
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Brazil",
@@ -72,7 +72,7 @@
       "p_r16": 0.6931,
       "p_r32": 1.0,
       "elo": 2075.0,
-      "delta_vs_yesterday": -0.0003
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Portugal",
@@ -84,7 +84,7 @@
       "p_r16": 0.7838,
       "p_r32": 1.0,
       "elo": 2080.4,
-      "delta_vs_yesterday": 0.0007
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Colombia",
@@ -96,7 +96,7 @@
       "p_r16": 0.9314,
       "p_r32": 1.0,
       "elo": 2077.3,
-      "delta_vs_yesterday": -0.0012
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Morocco",
@@ -108,7 +108,7 @@
       "p_r16": 0.5907,
       "p_r32": 1.0,
       "elo": 2057.5,
-      "delta_vs_yesterday": -0.0015
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Switzerland",
@@ -120,7 +120,7 @@
       "p_r16": 0.7582,
       "p_r32": 1.0,
       "elo": 2085.8,
-      "delta_vs_yesterday": -0.0015
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Netherlands",
@@ -132,7 +132,7 @@
       "p_r16": 0.4093,
       "p_r32": 1.0,
       "elo": 1991.4,
-      "delta_vs_yesterday": 0.0024
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Germany",
@@ -144,7 +144,7 @@
       "p_r16": 0.7428,
       "p_r32": 1.0,
       "elo": 2005.7,
-      "delta_vs_yesterday": 0.0002
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Norway",
@@ -156,7 +156,7 @@
       "p_r16": 0.7797,
       "p_r32": 1.0,
       "elo": 2016.9,
-      "delta_vs_yesterday": -0.0003
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Paraguay",
@@ -168,7 +168,7 @@
       "p_r16": 0.2235,
       "p_r32": 1.0,
       "elo": 1972.8,
-      "delta_vs_yesterday": 0.0009
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Japan",
@@ -180,7 +180,7 @@
       "p_r16": 0.3069,
       "p_r32": 1.0,
       "elo": 1990.8,
-      "delta_vs_yesterday": 0.001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Mexico",
@@ -192,7 +192,7 @@
       "p_r16": 0.6247,
       "p_r32": 1.0,
       "elo": 1978.4,
-      "delta_vs_yesterday": -0.0007
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "United States",
@@ -204,7 +204,7 @@
       "p_r16": 0.7721,
       "p_r32": 1.0,
       "elo": 1902.9,
-      "delta_vs_yesterday": 0.0003
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Ecuador",
@@ -216,7 +216,7 @@
       "p_r16": 0.3753,
       "p_r32": 1.0,
       "elo": 1910.6,
-      "delta_vs_yesterday": 0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Sweden",
@@ -228,7 +228,7 @@
       "p_r16": 0.2572,
       "p_r32": 1.0,
       "elo": 1872.5,
-      "delta_vs_yesterday": -0.0003
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Australia",
@@ -240,7 +240,7 @@
       "p_r16": 0.3765,
       "p_r32": 1.0,
       "elo": 1853.6,
-      "delta_vs_yesterday": 0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Egypt",
@@ -252,7 +252,7 @@
       "p_r16": 0.6235,
       "p_r32": 1.0,
       "elo": 1898.9,
-      "delta_vs_yesterday": 0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Austria",
@@ -264,7 +264,7 @@
       "p_r16": 0.0748,
       "p_r32": 1.0,
       "elo": 1922.0,
-      "delta_vs_yesterday": -0.0002
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Canada",
@@ -276,7 +276,7 @@
       "p_r16": 0.6816,
       "p_r32": 1.0,
       "elo": 1862.2,
-      "delta_vs_yesterday": -0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "South Africa",
@@ -288,7 +288,7 @@
       "p_r16": 0.3184,
       "p_r32": 1.0,
       "elo": 1739.5,
-      "delta_vs_yesterday": 0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Senegal",
@@ -312,7 +312,7 @@
       "p_r16": 0.2162,
       "p_r32": 1.0,
       "elo": 1925.3,
-      "delta_vs_yesterday": -0.0002
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "South Korea",
@@ -360,7 +360,7 @@
       "p_r16": 0.2279,
       "p_r32": 1.0,
       "elo": 1747.4,
-      "delta_vs_yesterday": -0.0002
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Scotland",
@@ -552,7 +552,7 @@
       "p_r16": 0.067,
       "p_r32": 1.0,
       "elo": 1778.3,
-      "delta_vs_yesterday": -0.0001
+      "delta_vs_yesterday": 0.0
     },
     {
       "team": "Ghana",
