@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-15T06:13:05.353940+00:00",
-  "model_version": "20506af",
+  "generated_at_utc": "2026-12-16T04:09:19.201317+00:00",
+  "model_version": "a738e8d",
   "structure": {
     "89": [
       [
@@ -377,19 +377,19 @@
       "top": [
         {
           "team": "France",
-          "p": 0.7741
+          "p": 0.7765
         },
         {
           "team": "Germany",
-          "p": 0.731
+          "p": 0.7428
         },
         {
           "team": "Sweden",
-          "p": 0.269
+          "p": 0.2572
         },
         {
           "team": "Paraguay",
-          "p": 0.2259
+          "p": 0.2235
         }
       ]
     },
@@ -398,19 +398,19 @@
       "top": [
         {
           "team": "Canada",
-          "p": 0.6736
+          "p": 0.6816
         },
         {
           "team": "Morocco",
-          "p": 0.6027
+          "p": 0.5907
         },
         {
           "team": "Netherlands",
-          "p": 0.3973
+          "p": 0.4093
         },
         {
           "team": "South Africa",
-          "p": 0.3264
+          "p": 0.3184
         }
       ]
     },
@@ -419,19 +419,19 @@
       "top": [
         {
           "team": "Norway",
-          "p": 0.7847
+          "p": 0.7797
         },
         {
           "team": "Brazil",
-          "p": 0.6892
+          "p": 0.6931
         },
         {
           "team": "Japan",
-          "p": 0.3108
+          "p": 0.3069
         },
         {
           "team": "Ivory Coast",
-          "p": 0.2153
+          "p": 0.2203
         }
       ]
     },
@@ -440,19 +440,19 @@
       "top": [
         {
           "team": "England",
-          "p": 0.931
+          "p": 0.933
         },
         {
           "team": "Mexico",
-          "p": 0.6223
+          "p": 0.6247
         },
         {
           "team": "Ecuador",
-          "p": 0.3777
+          "p": 0.3753
         },
         {
           "team": "DR Congo",
-          "p": 0.069
+          "p": 0.067
         }
       ]
     },
@@ -461,19 +461,19 @@
       "top": [
         {
           "team": "Spain",
-          "p": 0.9243
+          "p": 0.9252
         },
         {
           "team": "Portugal",
-          "p": 0.7821
+          "p": 0.7838
         },
         {
           "team": "Croatia",
-          "p": 0.2179
+          "p": 0.2162
         },
         {
           "team": "Austria",
-          "p": 0.0757
+          "p": 0.0748
         }
       ]
     },
@@ -482,19 +482,19 @@
       "top": [
         {
           "team": "Belgium",
-          "p": 0.8569
+          "p": 0.8606
         },
         {
           "team": "United States",
-          "p": 0.7786
+          "p": 0.7721
         },
         {
           "team": "Bosnia and Herzegovina",
-          "p": 0.2214
+          "p": 0.2279
         },
         {
           "team": "Algeria",
-          "p": 0.1431
+          "p": 0.1394
         }
       ]
     },
@@ -503,19 +503,19 @@
       "top": [
         {
           "team": "Argentina",
-          "p": 0.9639
+          "p": 0.9659
         },
         {
           "team": "Egypt",
-          "p": 0.6318
+          "p": 0.6235
         },
         {
           "team": "Australia",
-          "p": 0.3682
+          "p": 0.3765
         },
         {
           "team": "Cape Verde",
-          "p": 0.0361
+          "p": 0.0341
         }
       ]
     },
@@ -524,19 +524,19 @@
       "top": [
         {
           "team": "Colombia",
-          "p": 0.9302
+          "p": 0.9314
         },
         {
           "team": "Switzerland",
-          "p": 0.7613
+          "p": 0.7582
         },
         {
           "team": "Senegal",
-          "p": 0.2387
+          "p": 0.2418
         },
         {
           "team": "Ghana",
-          "p": 0.0698
+          "p": 0.0686
         }
       ]
     },
@@ -545,27 +545,27 @@
       "top": [
         {
           "team": "France",
-          "p": 0.5765
+          "p": 0.581
         },
         {
           "team": "Morocco",
-          "p": 0.4808
+          "p": 0.4714
         },
         {
           "team": "Netherlands",
-          "p": 0.315
+          "p": 0.3234
         },
         {
           "team": "Germany",
-          "p": 0.2634
+          "p": 0.2579
         },
         {
           "team": "Canada",
-          "p": 0.1531
+          "p": 0.151
         },
         {
           "team": "Paraguay",
-          "p": 0.1084
+          "p": 0.111
         }
       ]
     },
@@ -574,27 +574,27 @@
       "top": [
         {
           "team": "Spain",
-          "p": 0.7844
+          "p": 0.7828
         },
         {
           "team": "Belgium",
-          "p": 0.6929
+          "p": 0.7018
         },
         {
           "team": "United States",
-          "p": 0.2176
+          "p": 0.2102
         },
         {
           "team": "Portugal",
-          "p": 0.1681
+          "p": 0.1701
         },
         {
           "team": "Algeria",
-          "p": 0.0494
+          "p": 0.0469
         },
         {
           "team": "Bosnia and Herzegovina",
-          "p": 0.0401
+          "p": 0.0411
         }
       ]
     },
@@ -603,27 +603,27 @@
       "top": [
         {
           "team": "England",
-          "p": 0.8244
+          "p": 0.8228
         },
         {
           "team": "Brazil",
-          "p": 0.4394
+          "p": 0.4347
         },
         {
           "team": "Norway",
-          "p": 0.376
+          "p": 0.3767
         },
         {
           "team": "Japan",
-          "p": 0.1463
+          "p": 0.1474
         },
         {
           "team": "Mexico",
-          "p": 0.1017
+          "p": 0.1055
         },
         {
           "team": "Ecuador",
-          "p": 0.0563
+          "p": 0.054
         }
       ]
     },
@@ -632,27 +632,27 @@
       "top": [
         {
           "team": "Argentina",
-          "p": 0.8804
+          "p": 0.8806
         },
         {
           "team": "Colombia",
-          "p": 0.5201
+          "p": 0.5086
         },
         {
           "team": "Switzerland",
-          "p": 0.4101
+          "p": 0.42
         },
         {
           "team": "Egypt",
-          "p": 0.075
+          "p": 0.0728
         },
         {
           "team": "Senegal",
-          "p": 0.0623
+          "p": 0.0636
         },
         {
           "team": "Australia",
-          "p": 0.0383
+          "p": 0.0419
         }
       ]
     },
@@ -661,27 +661,27 @@
       "top": [
         {
           "team": "Spain",
-          "p": 0.695
+          "p": 0.6926
         },
         {
           "team": "France",
-          "p": 0.4323
+          "p": 0.4356
         },
         {
           "team": "Morocco",
-          "p": 0.2019
+          "p": 0.1947
         },
         {
           "team": "Belgium",
-          "p": 0.1558
+          "p": 0.1602
         },
         {
           "team": "Germany",
-          "p": 0.1461
+          "p": 0.1441
         },
         {
           "team": "Netherlands",
-          "p": 0.1149
+          "p": 0.1251
         }
       ]
     },
@@ -690,27 +690,27 @@
       "top": [
         {
           "team": "Argentina",
-          "p": 0.702
+          "p": 0.7108
         },
         {
           "team": "England",
-          "p": 0.6704
-        },
-        {
-          "team": "Colombia",
-          "p": 0.1505
+          "p": 0.666
         },
         {
           "team": "Brazil",
-          "p": 0.1446
+          "p": 0.1454
+        },
+        {
+          "team": "Colombia",
+          "p": 0.1451
         },
         {
           "team": "Switzerland",
-          "p": 0.1093
+          "p": 0.1062
         },
         {
           "team": "Norway",
-          "p": 0.0829
+          "p": 0.0891
         }
       ]
     },
@@ -719,27 +719,27 @@
       "top": [
         {
           "team": "Argentina",
-          "p": 0.3026
+          "p": 0.3072
         },
         {
           "team": "France",
-          "p": 0.2785
+          "p": 0.2735
         },
         {
           "team": "England",
-          "p": 0.2493
+          "p": 0.2438
         },
         {
           "team": "Morocco",
-          "p": 0.1474
+          "p": 0.1407
         },
         {
           "team": "Spain",
-          "p": 0.129
+          "p": 0.1306
         },
         {
           "team": "Germany",
-          "p": 0.1086
+          "p": 0.1089
         }
       ]
     },
@@ -748,27 +748,27 @@
       "top": [
         {
           "team": "Spain",
-          "p": 0.566
+          "p": 0.562
         },
         {
           "team": "England",
-          "p": 0.4211
+          "p": 0.4222
         },
         {
           "team": "Argentina",
-          "p": 0.3994
+          "p": 0.4036
         },
         {
           "team": "France",
-          "p": 0.1538
+          "p": 0.1621
         },
         {
           "team": "Belgium",
-          "p": 0.0797
+          "p": 0.0763
         },
         {
           "team": "Morocco",
-          "p": 0.0545
+          "p": 0.054
         }
       ]
     }
