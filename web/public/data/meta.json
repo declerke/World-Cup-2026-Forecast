@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T15:39:09.039178+00:00",
-  "model_version": "2789bb0",
+  "generated_at_utc": "2026-12-18T15:37:57.730428+00:00",
+  "model_version": "aada58d",
   "n_sims": 10000,
   "training_rows": 33014,
   "metrics": {
@@ -10,7 +10,7 @@
     "n_test": 2563,
     "n_dev": 29762,
     "base_rate_logloss": 1.0550003736713014,
-    "elo_only_logloss": 0.869530590411137,
+    "elo_only_logloss": 0.8695305904111372,
     "beats_elo_only": true,
     "beats_base_rate": true
   }

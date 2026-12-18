@@ -1,6 +1,6 @@
 {
-  "generated_at_utc": "2026-12-17T15:39:09.070030+00:00",
-  "model_version": "2789bb0",
+  "generated_at_utc": "2026-12-18T15:37:57.775979+00:00",
+  "model_version": "aada58d",
   "summary": {
     "n_scored": 100,
     "mean_brier": 0.4922,
